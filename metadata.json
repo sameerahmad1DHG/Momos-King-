@@ -1,0 +1,6 @@
+{
+  "name": "MOMOS KING",
+  "description": "MOMOS KING (गोला बाजार) - स्वाद वही, भरोसा नया! Order hot delicious Momos, Rolls, Chowmein, Burgers & Fast Food.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
